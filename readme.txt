@@ -27,7 +27,7 @@ Desarrollado y mantenido por [Planea Soluciones](https://planeasoluciones.com).
 
 1. Sube la carpeta `timp-events-viewer` a `/wp-content/plugins/`, o instala el ZIP desde **Plugins > Añadir nuevo > Subir plugin**.
 2. Activa el plugin.
-3. Ve a **Ajustes > TIMP Events** e introduce tu API Access Key (desde [developers.timp.pro](https://developers.timp.pro)).
+3. Ve a **TIMP Events** en el menú lateral (justo encima de Apariencia) e introduce tu API Access Key (desde [developers.timp.pro](https://developers.timp.pro)).
 4. Selecciona el centro autorizado de la lista desplegable (se detecta automáticamente).
 5. Inserta el shortcode `[timp_events]` en cualquier página o entrada.
 
@@ -37,7 +37,7 @@ Detalles completos de configuración y de la API de TIMP en el [README del repos
 
 = No aparecen sesiones =
 
-Verifica que el centro haya autorizado tu aplicación en el panel de TIMP y que la API Access Key sea correcta. Usa el botón "Probar Conexión" en Ajustes > TIMP Events para diagnosticarlo y revisa el "Registro de errores" de esa misma página, que guarda los últimos errores de conexión con TIMP aunque nadie los haya notificado.
+Verifica que el centro haya autorizado tu aplicación en el panel de TIMP y que la API Access Key sea correcta. Usa el botón "Probar Conexión" del menú TIMP Events para diagnosticarlo y revisa el "Registro de errores" de esa misma página, que guarda los últimos errores de conexión con TIMP aunque nadie los haya notificado.
 
 = ¿Se actualiza solo? =
 

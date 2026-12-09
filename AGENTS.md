@@ -37,7 +37,7 @@ No hay build ni servidor local: es un plugin que se instala copiando la carpeta 
   Registro de errores: `log_error()` guarda los últimos `ERROR_LOG_MAX` (50) errores de conexión
   con TIMP en la opción `timp_error_log` (agrupa repetidos consecutivos) y además los manda al log
   de PHP con prefijo `[TIMP]`; se ve y se vacía en la tarjeta «📜 Registro de errores» de
-  Ajustes > TIMP Events. Llamar a `log_error()` en todo fallo nuevo de la API.
+  el menú TIMP Events. Llamar a `log_error()` en todo fallo nuevo de la API.
 - `js/timp-events.js` — navegación por semanas/días y render de las tarjetas de sesión, vía
   AJAX a `admin-ajax.php` (acción `timp_get_events`).
 - `css/timp-events.css` — estilos de las tarjetas y navegación.
