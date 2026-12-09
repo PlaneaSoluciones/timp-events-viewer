@@ -519,13 +519,11 @@ class TIMP_Events_Plugin
             // Verificar en meta fields de Divi/otros builders
             if (!$has_shortcode) {
                 $meta = get_post_meta($post->ID);
-                foreach ($meta as $key => $value) {
-                    if (is_array($value)) {
-                        foreach ($value as $v) {
-                            if (is_string($v) && strpos($v, '[timp_events') !== false) {
-                                $has_shortcode = true;
-                                break 2;
-                            }
+                foreach ($meta as $values) {
+                    foreach ($values as $v) {
+                        if (str_contains($v, '[timp_events')) {
+                            $has_shortcode = true;
+                            break 2;
                         }
                     }
                 }
