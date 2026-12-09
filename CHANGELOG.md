@@ -7,6 +7,8 @@ y este proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-09
+
 ### Cambiado
 
 - La configuración del plugin pasa de Ajustes > TIMP Events a un menú propio, TIMP Events, en el menú lateral justo encima de Apariencia
