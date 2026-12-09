@@ -66,12 +66,14 @@ class TIMP_Events_Plugin
     // Menú de administración
     public function add_admin_menu()
     {
-        add_options_page(
+        add_menu_page(
             'TIMP Events Settings',
             'TIMP Events',
             'manage_options',
             'timp-events',
-            array($this, 'settings_page')
+            array($this, 'settings_page'),
+            'dashicons-clock',
+            58.9
         );
     }
 
@@ -179,7 +181,7 @@ class TIMP_Events_Plugin
     /**
      * Registra un error de conexión con TIMP.
      *
-     * Se guarda en la opción ERROR_LOG_OPTION (consultable desde Ajustes > TIMP Events) y
+     * Se guarda en la opción ERROR_LOG_OPTION (consultable desde el menú TIMP Events) y
      * también en el log de PHP con el prefijo [TIMP]. Si el error es idéntico al último
      * registrado, solo se incrementa su contador para no llenar el registro con repeticiones
      * (cada visitante que abre el calendario durante una caída generaría una entrada).
@@ -371,6 +373,10 @@ class TIMP_Events_Plugin
 ?>
         <div class="wrap">
             <h1>TIMP Events - Configuración</h1>
+            <?php
+            // Fuera de Ajustes, WordPress no muestra solo el aviso de «Ajustes guardados».
+            settings_errors();
+            ?>
 
             <form method="post" action="options.php">
                 <?php

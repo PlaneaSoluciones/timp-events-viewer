@@ -67,7 +67,7 @@ timp-events-viewer/
 
 ### Paso 2: Configurar el Plugin
 
-1. Ve a **Ajustes > TIMP Events** en el panel de WordPress
+1. Ve a **TIMP Events** en el menú lateral del panel de WordPress (justo encima de Apariencia)
 2. Introduce tu **API Access Key**
 3. Haz clic en **Guardar cambios**
 4. Los centros autorizados se detectarán automáticamente
@@ -251,7 +251,7 @@ if (event.tu_campo) {
 - Asegúrate de que el centro haya autorizado tu aplicación
 - Comprueba que el ID del Centro sea correcto
 - Revisa la consola del navegador (F12) para ver errores JavaScript
-- Revisa la tarjeta **📜 Registro de errores** en Ajustes > TIMP Events: guarda los últimos 50 errores de conexión con TIMP (también los que ven los visitantes), con fecha, mensaje, detalles y semana o actividad afectada
+- Revisa la tarjeta **📜 Registro de errores** en el menú TIMP Events: guarda los últimos 50 errores de conexión con TIMP (también los que ven los visitantes), con fecha, mensaje, detalles y semana o actividad afectada
 - En el log de PHP (`wp-content/debug.log` con `WP_DEBUG_LOG`, o el `error.log` del sitio) los errores salen con el prefijo `[TIMP]`
 
 ### Error: "API Access Key inválida"
