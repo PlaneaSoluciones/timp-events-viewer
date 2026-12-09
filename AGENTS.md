@@ -17,12 +17,15 @@ php -l timp-events-viewer.php
 # Instalar dependencias de desarrollo (lint)
 composer install
 
-# Linting
-vendor/bin/phpcs
-vendor/bin/phpstan analyse --memory-limit=768M
+# Linting completo (PHPCS + PHPStan): obligatorio antes del bump de versión
+composer run check
+
+# Por separado
+composer run lint
+composer run analyse
 
 # Autofix de estilo (lo que sea auto-corregible)
-vendor/bin/phpcbf
+composer run lint:fix
 ```
 
 No hay build ni servidor local: es un plugin que se instala copiando la carpeta en

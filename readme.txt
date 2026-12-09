@@ -4,7 +4,7 @@ Tags: timp, eventos, reservas, pilates, calendario
 Requires at least: 6.1
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.7.0
+Stable tag: 1.8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,9 @@ Verifica que el centro haya autorizado tu aplicación en el panel de TIMP y que 
 Sí, desde la versión 1.4.0 el plugin comprueba las Releases de GitHub y muestra el aviso de actualización habitual de WordPress.
 
 == Changelog ==
+
+= 1.8.0 =
+* La configuración del plugin pasa de Ajustes > TIMP Events a un menú propio, TIMP Events, en el menú lateral justo encima de Apariencia
 
 = 1.7.0 =
 * El registro de errores muestra cada incidencia con su inicio y su fin (cuando TIMP vuelve a responder bien), cuántas veces falló y la hora del último fallo; un mismo error ya no se parte en varias filas por cambiar de semana o intercalarse con otros
